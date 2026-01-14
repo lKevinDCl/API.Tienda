@@ -1,0 +1,31 @@
+{
+  "name": "api.tienda",
+  "version": "1.0.0",
+  "description": "Mi primer proyecto en aloux",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "env-cmd -f ./.env nodemon server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongodb": "3.5.11",
+    "mongoose": "5.13.3",
+    "body-parser": "1.20.3",
+    "method-override": "3.0.0",
+    "express-fileupload": "1.1.6",
+    "swagger-ui-express": "^4.6.2",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.0"
+  },
+  "devDependencies": {
+    "env-cmd": "9.0.3",
+    "nodemon": "3.0.2"
+  },
+  "engines": {
+    "node":  "22.20.0"
+  }
+}

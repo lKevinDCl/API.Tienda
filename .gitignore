@@ -1,0 +1,37 @@
+# Dependencias
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Entornos
+.env
+.env.local
+.env.*.local
+
+# Compilados y builds
+dist/
+build/
+coverage/
+
+# Cache
+.cache/
+.tmp/
+
+# IDEs y editores
+.vscode/
+.idea/
+*.swp
+
+# Otros
+*.pid
+*.seed
+*.tgz
